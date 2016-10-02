@@ -1,1 +1,1 @@
-Welcome to the homeworkLogin wiki!
+[Servlet과 JSP를 활용한 홈페이지](https://github.com/youngTWO/homeworkLogin/wiki/Servlet%EA%B3%BC-JSP%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80)
