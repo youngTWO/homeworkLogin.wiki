@@ -55,5 +55,5 @@
 
 
 ##3. 구현환경
-  환경 : Windows10, Java1.8, Spring4.2.5, Tomcat8.0  
+  환경 : Windows10, Java1.8, Tomcat8.0  
   도구 : Eclipse
